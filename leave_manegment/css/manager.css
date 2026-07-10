@@ -1,0 +1,278 @@
+/* ==========================================
+   Manager Dashboard CSS
+========================================== */
+
+
+/* Manager Page */
+
+body{
+    background:#6d737c;
+}
+
+
+/* ==========================================
+   Manager Header
+========================================== */
+
+.topbar h1{
+
+    color:#1e293b;
+
+}
+
+
+
+/* ==========================================
+   Leave Request Section
+========================================== */
+
+#requests{
+
+    margin-top:20px;
+
+}
+
+
+#requests table{
+
+    width:100%;
+
+}
+
+
+
+/* ==========================================
+   Search Box
+========================================== */
+
+#searchEmployee,
+#employeeSearch{
+
+    border:1px solid #cbd5e1;
+
+    background:#fff;
+
+}
+
+
+#searchEmployee:focus,
+#employeeSearch:focus{
+
+    border-color:#2563eb;
+
+}
+
+
+
+/* ==========================================
+   Request Status
+========================================== */
+
+.status{
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+
+
+.status.pending{
+
+    background:#fef3c7;
+
+    color:#92400e;
+
+}
+
+
+.status.approved{
+
+    background:#dcfce7;
+
+    color:#166534;
+
+}
+
+
+.status.rejected{
+
+    background:#fee2e2;
+
+    color:#991b1b;
+
+}
+
+
+
+/* ==========================================
+   Approve Reject Buttons
+========================================== */
+
+.approve-btn,
+.reject-btn{
+
+    border:none;
+
+    padding:8px 14px;
+
+    border-radius:6px;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:13px;
+
+    margin-right:5px;
+
+    transition:.3s;
+
+}
+
+
+
+.approve-btn{
+
+    background:#16a34a;
+
+}
+
+
+.approve-btn:hover{
+
+    background:#15803d;
+
+}
+
+
+
+.reject-btn{
+
+    background:#dc2626;
+
+}
+
+
+.reject-btn:hover{
+
+    background:#b91c1c;
+
+}
+
+
+
+/* ==========================================
+   Employee List
+========================================== */
+
+#employees{
+
+    margin-top:30px;
+
+}
+
+
+#employees table th{
+
+    background:#2563eb;
+
+}
+
+
+
+/* ==========================================
+   Manager Statistics Cards
+========================================== */
+
+
+.cards .card{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+.cards .card::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:100px;
+
+    height:100px;
+
+    background:rgba(255,255,255,.15);
+
+    border-radius:50%;
+
+    right:-30px;
+
+    bottom:-30px;
+
+}
+
+
+
+/* ==========================================
+   Action Area
+========================================== */
+
+.action-area{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+
+
+/* ==========================================
+   Empty Request Message
+========================================== */
+
+.no-data{
+
+    text-align:center;
+
+    padding:25px;
+
+    color:#64748b;
+
+}
+
+
+
+/* ==========================================
+   Responsive
+========================================== */
+
+
+@media(max-width:768px){
+
+
+    .action-area{
+
+        flex-direction:column;
+
+    }
+
+
+    .approve-btn,
+    .reject-btn{
+
+        width:100%;
+
+    }
+
+
+}

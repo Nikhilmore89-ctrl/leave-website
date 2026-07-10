@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manager Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/manager.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-user-tie"></i>
+            <h2>LeaveMS</h2>
+        </div>
+
+        <ul>
+
+            <li class="active">
+                <a href="#dashboard">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="#requests">
+                    <i class="fa-solid fa-list-check"></i>
+                    Leave Requests
+                </a>
+            </li>
+
+            <li>
+                <a href="#employees">
+                    <i class="fa-solid fa-users"></i>
+                    Employees
+                </a>
+            </li>
+
+            <li>
+                <a href="#" id="logoutBtn">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+
+            <h1>Manager Dashboard</h1>
+
+            <div class="profile">
+                <i class="fa-solid fa-user-circle"></i>
+                <span id="managerName">Welcome Manager</span>
+            </div>
+
+        </header>
+
+        <!-- Dashboard Cards -->
+        <section class="cards">
+
+            <div class="card blue">
+                <i class="fa-solid fa-file"></i>
+                <h3>Total Requests</h3>
+                <h2 id="totalRequest">0</h2>
+            </div>
+
+            <div class="card orange">
+                <i class="fa-solid fa-hourglass-half"></i>
+                <h3>Pending</h3>
+                <h2 id="pendingRequest">0</h2>
+            </div>
+
+            <div class="card green">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>Approved</h3>
+                <h2 id="approvedRequest">0</h2>
+            </div>
+
+            <div class="card red">
+                <i class="fa-solid fa-circle-xmark"></i>
+                <h3>Rejected</h3>
+                <h2 id="rejectedRequest">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Leave Requests -->
+        <section id="requests" class="table-section">
+
+            <div class="table-header">
+
+                <h2>Leave Requests</h2>
+
+                <input
+                        type="text"
+                        id="searchEmployee"
+                        placeholder="Search Employee">
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>Employee</th>
+                    <th>Department</th>
+                    <th>Leave Type</th>
+                    <th>From</th>
+                    <th>To</th>
+                    <th>Status</th>
+                    <th>Action</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody id="leaveRequestTable">
+
+                <!-- API Data -->
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Employee List -->
+        <section id="employees" class="table-section">
+
+            <div class="table-header">
+
+                <h2>Employee List</h2>
+
+                <input
+                        type="text"
+                        id="employeeSearch"
+                        placeholder="Search Employee">
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Department</th>
+                    <th>Role</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody id="employeeTable">
+
+                <!-- API Data -->
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <footer class="footer">
+
+            <p>
+
+                © 2026 DEVLOP BY - NIKHIL MORE|
+
+                Manager Dashboard
+
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- JavaScript -->
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/manager.js"></script>
+
+</body>
+</html>

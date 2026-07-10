@@ -1,0 +1,268 @@
+/* ==========================================
+   Reports Dashboard CSS
+========================================== */
+
+
+/* Reports Page */
+
+body{
+    background:#f4f7fc;
+}
+
+
+
+/* ==========================================
+   Reports Header
+========================================== */
+
+.topbar h1{
+
+    color:#1e293b;
+
+}
+
+
+
+/* ==========================================
+   Report Cards
+========================================== */
+
+.cards .card{
+
+    text-align:left;
+
+}
+
+
+.cards .card i{
+
+    font-size:40px;
+
+}
+
+
+.cards .card h3{
+
+    margin-top:10px;
+
+}
+
+
+
+/* ==========================================
+   Report Tables
+========================================== */
+
+.table-section{
+
+    margin-top:25px;
+
+}
+
+
+
+.table-section table{
+
+    width:100%;
+
+}
+
+
+
+.table-section th{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+
+
+.table-section td{
+
+    padding:15px;
+
+}
+
+
+
+/* ==========================================
+   Report Title
+========================================== */
+
+.table-header h2{
+
+    color:#2563eb;
+
+    font-size:22px;
+
+}
+
+
+
+/* ==========================================
+   Statistics Box
+========================================== */
+
+.report-box{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    margin-bottom:25px;
+
+}
+
+
+
+.report-box h3{
+
+    color:#2563eb;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.report-box p{
+
+    color:#64748b;
+
+}
+
+
+
+/* ==========================================
+   Progress Bar
+========================================== */
+
+.progress{
+
+    height:10px;
+
+    background:#e5e7eb;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    margin-top:10px;
+
+}
+
+
+.progress span{
+
+    display:block;
+
+    height:100%;
+
+    background:#2563eb;
+
+    border-radius:10px;
+
+}
+
+
+
+/* ==========================================
+   Report Filters
+========================================== */
+
+.report-filter{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.report-filter select,
+.report-filter input{
+
+    width:200px;
+
+}
+
+
+
+/* ==========================================
+   Export Button
+========================================== */
+
+.export-btn{
+
+    background:#16a34a;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+
+
+.export-btn:hover{
+
+    background:#15803d;
+
+}
+
+
+
+/* ==========================================
+   Empty Report
+========================================== */
+
+.empty-report{
+
+    text-align:center;
+
+    padding:30px;
+
+    color:#64748b;
+
+}
+
+
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:768px){
+
+
+    .report-filter{
+
+        flex-direction:column;
+
+    }
+
+
+    .report-filter select,
+    .report-filter input{
+
+        width:100%;
+
+    }
+
+
+}

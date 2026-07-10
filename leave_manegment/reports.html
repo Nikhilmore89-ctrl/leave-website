@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports | Leave Management System</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/reports.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-chart-pie"></i>
+            <h2>LeaveMS</h2>
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="admin.html">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="#">
+                    <i class="fa-solid fa-chart-column"></i>
+                    Reports
+                </a>
+            </li>
+
+            <li>
+                <a href="#" id="logoutBtn">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+
+            <h1>Reports Dashboard</h1>
+
+            <div class="profile">
+                <i class="fa-solid fa-user-shield"></i>
+                <span>Administrator</span>
+            </div>
+
+        </header>
+
+        <!-- Report Cards -->
+        <section class="cards">
+
+            <div class="card blue">
+                <i class="fa-solid fa-calendar-days"></i>
+                <h3>Total Leave Requests</h3>
+                <h2 id="totalLeaves">0</h2>
+            </div>
+
+            <div class="card green">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>Approved Leaves</h3>
+                <h2 id="approvedLeaves">0</h2>
+            </div>
+
+            <div class="card orange">
+                <i class="fa-solid fa-hourglass-half"></i>
+                <h3>Pending Leaves</h3>
+                <h2 id="pendingLeaves">0</h2>
+            </div>
+
+            <div class="card red">
+                <i class="fa-solid fa-circle-xmark"></i>
+                <h3>Rejected Leaves</h3>
+                <h2 id="rejectedLeaves">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Department Report -->
+        <section class="table-section">
+
+            <div class="table-header">
+                <h2>Department Report</h2>
+            </div>
+
+            <table>
+
+                <thead>
+
+                <tr>
+                    <th>Department</th>
+                    <th>Total Employees</th>
+                    <th>Total Leaves</th>
+                </tr>
+
+                </thead>
+
+                <tbody id="departmentReport">
+
+                <!-- API Data -->
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Employee Report -->
+        <section class="table-section">
+
+            <div class="table-header">
+                <h2>Employee Leave Report</h2>
+            </div>
+
+            <table>
+
+                <thead>
+
+                <tr>
+                    <th>Employee</th>
+                    <th>Department</th>
+                    <th>Approved</th>
+                    <th>Pending</th>
+                    <th>Rejected</th>
+                </tr>
+
+                </thead>
+
+                <tbody id="employeeReport">
+
+                <!-- API Data -->
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <footer class="footer">
+
+            <p>
+
+                © 2026 DEVLOP BY - NIKHIL MORE|
+
+                Reports Dashboard
+
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/reports.js"></script>
+
+</body>
+</html>

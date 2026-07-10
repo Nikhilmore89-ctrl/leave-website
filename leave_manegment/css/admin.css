@@ -1,0 +1,312 @@
+/* ==========================================
+   Admin Dashboard CSS
+========================================== */
+
+
+/* Admin Page */
+
+body{
+    background:#030811;
+}
+
+
+/* ==========================================
+   Admin Header
+========================================== */
+
+.topbar h1{
+
+    color:#1e293b;
+
+}
+
+
+
+/* ==========================================
+   Add Employee Form
+========================================== */
+
+#employeeForm{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+
+#employeeForm .btn{
+
+    width:220px;
+
+    margin-top:10px;
+
+}
+
+
+
+/* Input Hover */
+
+#employeeForm input:hover,
+#employeeForm select:hover{
+
+    border-color:#2563eb;
+
+}
+
+
+
+/* ==========================================
+   Employee Table
+========================================== */
+
+#employees{
+
+    margin-top:30px;
+
+}
+
+
+#employees table{
+
+    width:100%;
+
+}
+
+
+#employees th{
+
+    background:#2563eb;
+
+}
+
+
+#employees td{
+
+    padding:14px;
+
+}
+
+
+
+/* ==========================================
+   Edit Delete Buttons
+========================================== */
+
+.edit-btn,
+.delete-btn{
+
+    padding:8px 14px;
+
+    border:none;
+
+    border-radius:6px;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:13px;
+
+    margin-right:5px;
+
+    transition:.3s;
+
+}
+
+
+.edit-btn{
+
+    background:#2563eb;
+
+}
+
+
+.edit-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+.delete-btn{
+
+    background:#dc2626;
+
+}
+
+
+.delete-btn:hover{
+
+    background:#b91c1c;
+
+}
+
+
+
+/* ==========================================
+   Admin Cards
+========================================== */
+
+.cards .card{
+
+    transition:.3s;
+
+}
+
+
+.cards .card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+/* ==========================================
+   Employee Search
+========================================== */
+
+#searchEmployee{
+
+    width:300px;
+
+}
+
+
+#searchEmployee:focus{
+
+    border-color:#2563eb;
+
+}
+
+
+
+/* ==========================================
+   Add Employee Button
+========================================== */
+
+.add-btn{
+
+    background:#16a34a;
+
+    color:white;
+
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+
+.add-btn:hover{
+
+    background:#15803d;
+
+}
+
+
+
+/* ==========================================
+   Modal Form
+========================================== */
+
+.modal-content h2{
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+
+}
+
+
+.modal-content input,
+.modal-content select{
+
+    margin-bottom:15px;
+
+}
+
+
+
+/* ==========================================
+   Admin Role Badge
+========================================== */
+
+.role-badge{
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+
+    font-weight:600;
+
+}
+
+
+.role-admin{
+
+    background:#fee2e2;
+
+    color:#991b1b;
+
+}
+
+
+.role-manager{
+
+    background:#dbeafe;
+
+    color:#1e40af;
+
+}
+
+
+.role-employee{
+
+    background:#dcfce7;
+
+    color:#166534;
+
+}
+
+
+
+/* ==========================================
+   Responsive
+========================================== */
+
+
+@media(max-width:768px){
+
+
+    #employeeForm{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    #employeeForm .btn{
+
+        width:100%;
+
+    }
+
+
+    #searchEmployee{
+
+        width:100%;
+
+    }
+
+
+}

@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Dashboard | Leave Management System</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/employee.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- ========================= -->
+    <!-- Sidebar -->
+    <!-- ========================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-calendar-check"></i>
+
+            <h2>LMS</h2>
+
+        </div>
+
+        <ul class="menu">
+
+            <li class="active">
+
+                <a href="#dashboard">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <span>Dashboard</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#profile">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <span>My Profile</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#applyLeave">
+
+                    <i class="fa-solid fa-file-circle-plus"></i>
+
+                    <span>Apply Leave</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#history">
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    <span>Leave History</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#" id="logoutBtn">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Logout</span>
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+
+    <!-- ========================= -->
+    <!-- Main Content -->
+    <!-- ========================= -->
+
+    <main class="main-content">
+
+
+
+        <!-- ========================= -->
+        <!-- Top Header -->
+        <!-- ========================= -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Employee Dashboard</h1>
+
+                <p>
+
+                    Welcome,
+
+                    <strong id="employeeName">
+                        Loading...
+                    </strong>
+
+                </p>
+
+            </div>
+
+
+
+            <div class="top-right">
+
+                <div class="notification">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    <span class="badge">
+                        0
+                    </span>
+
+                </div>
+
+
+
+                <div class="profile-box">
+
+                    <i class="fa-solid fa-user-circle"></i>
+
+                    <div>
+
+                        <h4 id="profileTopName">
+                            Employee
+                        </h4>
+
+                        <small id="profileTopRole">
+                            EMPLOYEE
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- ========================= -->
+        <!-- Dashboard -->
+        <!-- ========================= -->
+
+        <section id="dashboard" class="dashboard-section">
+
+            <h2>
+
+                <i class="fa-solid fa-chart-column"></i>
+
+                Dashboard Overview
+
+            </h2>
+
+
+
+            <div class="cards">
+
+
+
+                <!-- Total -->
+
+                <div class="card blue">
+
+                    <div class="icon">
+
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                    </div>
+
+                    <div class="content">
+
+                        <h4>Total Leaves</h4>
+
+                        <h2 id="totalLeaves">
+                            0
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Used -->
+
+                <div class="card orange">
+
+                    <div class="icon">
+
+                        <i class="fa-solid fa-calendar-check"></i>
+
+                    </div>
+
+                    <div class="content">
+
+                        <h4>Used Leaves</h4>
+
+                        <h2 id="usedLeaves">
+                            0
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Remaining -->
+
+                <div class="card green">
+
+                    <div class="icon">
+
+                        <i class="fa-solid fa-calendar-plus"></i>
+
+                    </div>
+
+                    <div class="content">
+
+                        <h4>Remaining Leaves</h4>
+
+                        <h2 id="remainingLeaves">
+                            0
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Department -->
+
+                <div class="card purple">
+
+                    <div class="icon">
+
+                        <i class="fa-solid fa-building"></i>
+
+                    </div>
+
+                    <div class="content">
+
+                        <h4>Department</h4>
+
+                        <h2 id="employeeDepartment">
+                            --
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+
+
+            <!-- Dashboard Summary -->
+
+            <div class="dashboard-summary">
+
+                <div class="summary-card">
+
+                    <h3>
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        Approved
+
+                    </h3>
+
+                    <h1 id="approvedLeaves">
+                        0
+                    </h1>
+
+                </div>
+
+
+
+                <div class="summary-card">
+
+                    <h3>
+
+                        <i class="fa-solid fa-hourglass-half"></i>
+
+                        Pending
+
+                    </h3>
+
+                    <h1 id="pendingLeaves">
+                        0
+                    </h1>
+
+                </div>
+
+
+
+                <div class="summary-card">
+
+                    <h3>
+
+                        <i class="fa-solid fa-circle-xmark"></i>
+
+                        Rejected
+
+                    </h3>
+
+                    <h1 id="rejectedLeaves">
+                        0
+                    </h1>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ========= Part 2 starts from here ========= -->
+
+                <!-- ========================= -->
+        <!-- Employee Profile -->
+        <!-- ========================= -->
+
+        <section id="profile" class="profile-section">
+
+            <h2>
+                <i class="fa-solid fa-user"></i>
+                My Profile
+            </h2>
+
+            <div class="profile-card">
+
+                <div class="profile-image">
+
+                    <i class="fa-solid fa-user-circle"></i>
+
+                </div>
+
+                <div class="profile-details">
+
+                    <div class="profile-row">
+
+                        <label>Employee Name</label>
+
+                        <span id="profileName">
+                            Loading...
+                        </span>
+
+                    </div>
+
+                    <div class="profile-row">
+
+                        <label>Email</label>
+
+                        <span id="profileEmail">
+                            Loading...
+                        </span>
+
+                    </div>
+
+                    <div class="profile-row">
+
+                        <label>Role</label>
+
+                        <span id="profileRole">
+                            EMPLOYEE
+                        </span>
+
+                    </div>
+
+                    <div class="profile-row">
+
+                        <label>Department</label>
+
+                        <span id="profileDepartment">
+                            --
+                        </span>
+
+                    </div>
+
+                    <div class="profile-row">
+
+                        <label>Joining Date</label>
+
+                        <span id="profileJoiningDate">
+                            --
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ========================= -->
+        <!-- Apply Leave -->
+        <!-- ========================= -->
+
+        <section id="applyLeave" class="form-section">
+
+            <h2>
+
+                <i class="fa-solid fa-file-circle-plus"></i>
+
+                Apply Leave
+
+            </h2>
+
+            <form id="leaveForm">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="leaveType">
+
+                            Leave Type
+
+                        </label>
+
+                        <select id="leaveType" required>
+
+                            <option value="">
+                                Select Leave Type
+                            </option>
+
+                            <option value="Casual">
+                                Casual Leave
+                            </option>
+
+                            <option value="Sick">
+                                Sick Leave
+                            </option>
+
+                            <option value="Earned">
+                                Earned Leave
+                            </option>
+
+                            <option value="Emergency">
+                                Emergency Leave
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="startDate">
+
+                            From Date
+
+                        </label>
+
+                        <input
+                                type="date"
+                                id="startDate"
+                                required>
+
+                    </div>
+
+
+
+                    <div class="form-group">
+
+                        <label for="endDate">
+
+                            To Date
+
+                        </label>
+
+                        <input
+                                type="date"
+                                id="endDate"
+                                required>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="form-row">
+
+                    <div class="form-group full-width">
+
+                        <label for="reason">
+
+                            Reason
+
+                        </label>
+
+                        <textarea
+                                id="reason"
+                                rows="5"
+                                placeholder="Enter leave reason..."
+                                required>
+
+                        </textarea>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="button-group">
+
+                    <button
+                            type="submit"
+                            class="btn btn-primary">
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                        Apply Leave
+
+                    </button>
+
+
+
+                    <button
+                            type="reset"
+                            class="btn btn-secondary">
+
+                        <i class="fa-solid fa-rotate-left"></i>
+
+                        Reset
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+                <!-- ===================================== -->
+        <!-- Leave History -->
+        <!-- ===================================== -->
+
+        <section id="history" class="table-section">
+
+            <div class="table-header">
+
+                <h2>
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    Leave History
+
+                </h2>
+
+                <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search Leave Type..."
+                        autocomplete="off">
+
+            </div>
+
+            <div class="table-responsive">
+
+                <table class="leave-table">
+
+                    <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+
+                        <th>Leave Type</th>
+
+                        <th>From Date</th>
+
+                        <th>To Date</th>
+
+                        <th>Reason</th>
+
+                        <th>Applied Date</th>
+
+                        <th>Status</th>
+
+                        <th>Manager Comment</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                    </thead>
+
+                    <tbody id="leaveTableBody">
+
+                    <!-- Data Loaded From employee.js -->
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================================== -->
+        <!-- Footer -->
+        <!-- ===================================== -->
+
+        <footer class="footer">
+
+            <p>
+
+                © 2026 DEVLOP BY - NIKHIL MORE|
+
+                Employee Dashboard
+
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- ===================================== -->
+<!-- Loading Spinner -->
+<!-- ===================================== -->
+
+<div id="loader" class="loader-container" style="display:none;">
+
+    <div class="loader"></div>
+
+</div>
+
+
+<!-- ===================================== -->
+<!-- Success / Error Message -->
+<!-- ===================================== -->
+
+<div id="toast" class="toast"></div>
+
+
+<!-- ===================================== -->
+<!-- JavaScript Files -->
+<!-- ===================================== -->
+
+<script src="js/config.js"></script>
+
+<script src="js/api.js"></script>
+
+<script src="js/employee.js"></script>
+
+</body>
+</html>
